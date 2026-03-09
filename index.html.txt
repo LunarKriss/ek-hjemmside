@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EK Effektiv Kundeservice</title>
+
+<style>
+body{font-family:Arial, sans-serif;margin:0;background:#f4f6f8}
+
+header{background:#0b3d91;color:white;text-align:center;padding:60px 20px}
+header h1{font-size:40px;margin-bottom:10px}
+header p{font-size:18px;margin-bottom:25px}
+
+.hero-button{
+background:white;
+color:#0b3d91;
+padding:14px 26px;
+border-radius:8px;
+font-weight:bold;
+text-decoration:none;
+}
+
+nav{background:#082c6c;padding:12px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 15px;font-weight:bold}
+
+section{max-width:950px;margin:auto;padding:40px 20px}
+
+.box{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+margin-bottom:25px
+}
+
+h2{margin-top:0}
+
+ul{line-height:1.8}
+
+button{
+background:#0b3d91;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+cursor:pointer
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc
+}
+
+footer{background:#0b3d91;color:white;text-align:center;padding:15px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>EK Effektiv Kundeservice</h1>
+<p>Vi hjælper medarbejdere med at tjekke deres lønsedler og sikre at de får den løn og de feriedage de har ret til.</p>
+<a class="hero-button" href="#medlem">Bliv medlem</a>
+</header>
+
+<nav>
+<a href="#om">Om EK</a>
+<a href="#start">Hvorfor vi startede</a>
+<a href="#service">Vores service</a>
+<a href="#vaerdi">Værdi for kunder</a>
+<a href="#pris">Pris</a>
+<a href="#upload">Upload lønseddel</a>
+<a href="#kontakt">Kontakt</a>
+</nav>
+
+<section id="om">
+<div class="box">
+<h2>Navn EK</h2>
+<p>EK står for <strong>Effektiv Kundeservice</strong>. Virksomheden hjælper medarbejdere med at forstå deres lønseddel og sikre at de får den løn, feriepenge og feriedage de har ret til.</p>
+
+<ul>
+<li>Samler mennesker omkring stærke værdier</li>
+<li>Giver medlemmerne en stemme og en plads</li>
+<li>Skaber tryghed og stabilitet på tværs af generationer</li>
+<li>Udvikler sig i takt med tiden uden at miste sine rødder</li>
+<li>Bliver et naturligt valg for dem der søger fællesskab frem for konkurrence</li>
+</ul>
+</div>
+</section>
+
+<section id="start">
+<div class="box">
+<h2>Hvorfor vi startede</h2>
+<p>Vi har valgt at starte EK fordi der mangler et sted hvor folk mellem 16 og 45 år især dem der arbejder med mad kan få hurtig og enkel hjælp.</p>
+
+<p>Mange i branchen har travlt og skiftende arbejdstider. Derfor har vi lavet EK så det bliver lettere og mere overskueligt at få støtte og svar når man har brug for det.</p>
+</div>
+</section>
+
+<section id="service">
+<div class="box">
+<h2>Vores service</h2>
+<p>Vores service er at hjælpe folk hvis de tror de mangler penge fra deres arbejde eller ikke har fået de sygedage eller feriedage de har ret til.</p>
+
+<ul>
+<li>Hjælp til lønsedler</li>
+<li>Tjek hvis man er blevet snydt for løn</li>
+<li>Tjek af feriepenge</li>
+<li>Tjek af feriedage</li>
+<li>Forklaring af lønsedler</li>
+</ul>
+
+<button onclick="alert('Tak fordi du kontakter EK. Vi hjælper gerne med din lønseddel.')">Få hjælp</button>
+</div>
+</section>
+
+<section id="vaerdi">
+<div class="box">
+<h2>Hvilken værdi skaber EK</h2>
+<p>EK skaber et bedre arbejdsmiljø for alle medlemmer.</p>
+
+<ul>
+<li>Skaber tryghed og gennemsigtighed</li>
+<li>Sikrer at medarbejdere får den løn de har krav på</li>
+<li>Sikrer at folk får deres rettigheder</li>
+<li>Bidrager til et mere retfærdigt arbejdsmiljø</li>
+</ul>
+</div>
+</section>
+
+<section id="pris">
+<div class="box">
+<h2>Pris og medlemskab</h2>
+
+<p>EK priser</p>
+<ul>
+<li>300 kr om måneden uden a kasse</li>
+<li>850 kr om måneden med a kasse</li>
+</ul>
+
+<p>EK er billigere end mange traditionelle fagforeninger og derfor attraktivt for unge og deltidsansatte.</p>
+</div>
+</section>
+
+<section id="medlem">
+<div class="box">
+<h2>Bliv medlem</h2>
+<p>Bliv medlem af EK og få hjælp til dine lønsedler og rettigheder på arbejdspladsen.</p>
+
+<input type="text" placeholder="Navn">
+<input type="email" placeholder="Email">
+<button>Bliv medlem</button>
+</div>
+</section>
+
+<section id="upload">
+<div class="box">
+<h2>Upload din lønseddel</h2>
+<p>Hvis du er i tvivl om din løn eller dine feriedage kan du sende din lønseddel til os.</p>
+
+<input type="file">
+<textarea placeholder="Skriv hvis der er noget du er i tvivl om"></textarea>
+<button>Send lønseddel</button>
+</div>
+</section>
+
+<section id="kontakt">
+<div class="box">
+<h2>Kontakt</h2>
+<p>Email kontakt@ek.dk</p>
+<p>Telefon 12 34 56 78</p>
+<p>Hjemmeside www.ek.dk</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 EK Effektiv Kundeservice</p>
+</footer>
+
+</body>
+</html>
